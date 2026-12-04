@@ -5,7 +5,7 @@ import streamlit as st
 
 from preprocess import clean_text
 
-MODELS_DIR = Path(__file__).resolve().parent.parent.parent / "models"
+MODELS_DIR = Path(__file__).resolve().parent.parent.parent / "models/text"
 
 
 @st.cache_resource
