@@ -27,7 +27,7 @@ BASE_DIR = Path(__file__).resolve().parent
 #   project_root/app/app.py + project_root/models/image/
 MODEL_DIR_CANDIDATES = [
     BASE_DIR / "models" / "image",
-    BASE_DIR.parent / "models" / "image",
+   BASE_DIR.parent.parent / "models" / "image",
 ]
 MODELS_DIR = next(
     (path for path in MODEL_DIR_CANDIDATES if path.is_dir()),
